@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+
+  
+
+
+
+    <header>
+
+        <div class="container" onclick="gohome()">
+            <i class="fa-solid fa-book-open"></i>
+            <p>ST Hubs</p>
+        </div>
+
+
+        <div class="search-box ">
+            <input type="text" id="searchInput" placeholder="Search teachers, channels...">
+            <button onclick="searchData()">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+        </div>
+
+
+        <div class="container1">
+            <div class="channel" onclick="showChannel()">Channel</div>
+            <div class="teacher" onclick="showTeacher()">Teacher</div>
+        </div>
+
+
+
+    </header>
+
+
+    <div class="container2 ">
+        <div class="hero">
+            <h2>Welcome to Our Learning Platform</h2>
+
+            <p>Explore educational content in multiple languages. Learn anytime, anywhere with easy and free resources.
+            </p>
+
+            <h3>Discover the Best YouTube Teachers</h3>
+            <p>Learn anything from the best educators across the globe. Choose your language, pick a topic, and start
+                learning!</p>
+        </div>
+    </div>
+
+
+
+
+    <div class="feedback-wrapper">
+
+        <div class="feedback-tab">
+            Feedback
+        </div>
+
+        <div class="feedback-box">
+            <div class="feedback-header">⭐ Feedback</div>
+
+            <div class="feedback-body">
+                <textarea id="reviewText" placeholder="Write feedback"></textarea>
+                <button onclick="submitReview()">Submit</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <footer onclick="footerMessage()">
+
+        <h2>Thank you for visiting our website. We hope you enjoyed the content and learned something new.
+        </h2>
+
+        <p>
+            © 2026 All Rights Reserved
+        </p>
+
+    </footer>
+    <script src="script.js"></script>
+    </body>
+
+</html>

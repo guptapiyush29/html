@@ -1,0 +1,348 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    color: black;
+    cursor: pointer;
+}
+
+header {
+    height: 100px;
+    background-color: rgb(236, 133, 59);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 0 40px;
+}
+
+.container {
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    margin: 0;
+    width: auto;
+    height: auto;
+
+
+}
+
+.container:hover {
+    border-bottom: 2px solid whitesmoke;
+}
+
+.fa-book-open {
+    color: whitesmoke;
+    margin-top: 5px;
+    font-size: 30px;
+
+}
+
+.container p {
+    color: whitesmoke;
+    font-weight: 800;
+    font-size: 25px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 10px;
+    margin-top: 5px;
+
+
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.search-box input {
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    width: 250px;
+    font-size: 16px;
+}
+
+.search-box button {
+    border: none;
+    background-color: chocolate;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: rgb(180, 90, 20);
+}
+
+.container1 {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border: none;
+    width: auto;
+    height: auto;
+    margin: 0;
+}
+
+
+.channel {
+
+    font-size: 22px;
+    color: whitesmoke;
+    border: none;
+    width: auto;
+    height: auto;
+    margin: 0;
+
+}
+
+.channel:hover {
+    border-bottom: 2px solid whitesmoke;
+}
+
+.teacher {
+
+    font-size: 22px;
+    color: whitesmoke;
+    border: none;
+    width: auto;
+    height: auto;
+    
+}
+
+.teacher:hover {
+    border-bottom: 2px solid whitesmoke;
+}
+
+.container2 {
+    height: 100vh;
+
+    background-image: url("images/focused-students-using-tablet-discussing-information.jpg");
+
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+
+    transition: background-image 1s ease-in-out;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.hero {
+    text-align: center;
+    color: white;
+    padding-top: 200px;
+}
+
+.hero h2 {
+    font-size: 50px;
+}
+
+.hero h3 {
+    color: chocolate;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    /* margin-top: 50px; */
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    font-size: 14px;
+}
+
+@media screen and (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px;
+    }
+
+    .container {
+        justify-content: center;
+    }
+
+    .container1 {
+        justify-content: center;
+        margin-top: 10px;
+        gap: 20px;
+    }
+
+    .hero {
+        padding-top: 120px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .hero h2 {
+        font-size: 30px;
+    }
+
+    .hero h3 {
+        font-size: 24px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    footer h2 {
+        font-size: 16px;
+    }
+
+
+    .search-box {
+        width: 90%;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+}
+
+
+/* ================= CHATBOX ================= */
+
+/* FLOATING WRAPPER */
+.feedback-wrapper {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+
+    font-family: Arial, sans-serif;
+    z-index: 9999;
+}
+
+/* FEEDBACK BUTTON (TAB) */
+.feedback-tab {
+    background: linear-gradient(135deg, #ff512f, #ff7b00);
+    color: white;
+
+    padding: 12px 18px;
+    border-radius: 50px;
+
+    cursor: pointer;
+    font-weight: bold;
+
+    box-shadow: 0 8px 20px rgba(255, 81, 47, 0.4);
+
+    transition: 0.3s ease;
+}
+
+.feedback-tab:hover {
+    transform: scale(1.05);
+}
+
+/* FEEDBACK BOX */
+.feedback-box {
+    width: 300px;
+
+    margin-bottom: 10px;
+
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(10px);
+
+    border-radius: 16px;
+
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+
+    overflow: hidden;
+
+    height: 0;
+    transition: 0.4s ease;
+}
+
+/* OPEN EFFECT */
+.feedback-wrapper:hover .feedback-box {
+    height: 260px;
+}
+
+/* HEADER */
+.feedback-header {
+    background: linear-gradient(135deg, #ff512f, #ff7b00);
+
+    color: white;
+    text-align: center;
+
+    padding: 12px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+/* BODY */
+.feedback-body {
+    padding: 12px;
+}
+
+/* TEXTAREA */
+.feedback-body textarea {
+    width: 100%;
+    height: 90px;
+
+    border: none;
+    outline: none;
+
+    border-radius: 10px;
+
+    padding: 10px;
+
+    resize: none;
+
+    box-shadow: inset 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* BUTTON */
+.feedback-body button {
+    width: 100%;
+    margin-top: 10px;
+
+    padding: 12px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: linear-gradient(135deg, #ff512f, #ff7b00);
+    color: white;
+
+    font-weight: bold;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.feedback-body button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(255, 81, 47, 0.3);
+}

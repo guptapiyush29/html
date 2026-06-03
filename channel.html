@@ -1,124 +1,181 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Channels - Student Hub</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Channels - Student Hub</title>
 
-<style>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.5),
+                    rgba(255, 255, 255, 0.2)), url(./focused-students-using-tablet-discussing-information.jpg);
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            cursor: pointer;
+        }
 
-body{
-    font-family: Arial, sans-serif;
-    background:#f4f4f4;
-    background-image: linear-gradient(rgba(255,255,255,0.5),
-rgba(255,255,255,0.2)),url(./focused-students-using-tablet-discussing-information.jpg);
-      background-repeat: no-repeat;  background-size: cover;
-     background-position: center;
-     background-attachment: fixed; 
-}
+        header {
+            background: #ec853b;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
 
-header{
-    background:#ec853b;
-    color:white;
-    text-align:center;
-    padding:20px;
-}
+        .channel-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 30px;
+        }
 
-.channel-container{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-    gap:20px;
-    padding:30px;
-}
+        .card {
+            background: white;
+            width: 300px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            cursor: pointer;
+            transition: 0.3s;
+        }
 
-.card{
-    background:white;
-    width:300px;
-    padding:20px;
-    border-radius:10px;
-    box-shadow:0 2px 8px rgba(0,0,0,0.2);
-    text-align:center;
-    cursor:pointer;
-    transition:0.3s;
-}
+        .card:hover {
+            transform: translateY(-5px);
+        }
 
-.card:hover{
-    transform:translateY(-5px);
-}
+        .channel-card {
+            cursor: pointer;
+            transition: 0.3s;
+        }
 
-.card h3{
-    margin-bottom:10px;
-    color:#ec853b;
-}
+        .channel-card:hover {
+            transform: translateY(-5px);
+        }
 
-.card p{
-    margin-bottom:10px;
-}
+        .card h3 {
+            margin-bottom: 10px;
+            color: #ec853b;
+        }
 
-</style>
+        .card p {
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #ff7b00, #b15f47);
+            color: white;
+
+            border: none;
+            border-radius: 8px;
+
+            padding: 10px 20px;
+            margin-top: 10px;
+
+            font-size: 16px;
+            font-weight: bold;
+
+            cursor: pointer;
+
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+
+            box-shadow: 0 5px 15px rgba(255, 87, 34, 0.4);
+        }
+
+        
+    </style>
 </head>
+
 <body>
 
-<header>
-    <h1>Programming Languages</h1>
-</header>
+    <header>
+        <h1>Programming Languages</h1>
+    </header>
 
-<div class="channel-container">
+    <div class="channel-container">
 
-    <div class="card">
-        <h3>C Language</h3>
-        <p>CodeWithHarry, Jenny's Lectures</p>
+        <div class="card">
+            <h3>C Language</h3>
+
+            <button class="btn" onclick="window.location.href='c.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>CPP Programming</h3>
+
+            <button class="btn" onclick="window.location.href='cpp.html'">
+                Watch Now
+            </button>
+        </div>
+        <div class="card">
+            <h3>Java</h3>
+            <button class="btn" onclick="window.location.href='Java.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Python</h3>
+            <button class="btn" onclick="window.location.href='Python.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>JavaScript</h3>
+            <button class="btn" onclick="window.location.href='JavaScript.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>HTML</h3>
+            <button class="btn" onclick="window.location.href='HTML.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>CSS</h3>
+            <button class="btn" onclick="window.location.href='css.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>PHP</h3>
+            <button class="btn" onclick="window.location.href='PHP.html'">
+                Watch Now
+            </button>
+        </div>
+
+        <div class="card">
+            <h3>Go Language</h3>
+            <button class="btn" onclick="window.location.href='go.html'">
+                Watch Now
+            </button>
+        </div>
+
+
     </div>
-
-    <div class="card">
-        <h3>C++</h3>
-        <p>CodeWithHarry, Apna College</p>
-    </div>
-
-    <div class="card">
-        <h3>Java</h3>
-        <p>Apna College, Kunal Kushwaha</p>
-    </div>
-
-    <div class="card">
-        <h3>Python</h3>
-        <p>CodeWithHarry, Chai Aur Code</p>
-    </div>
-
-    <div class="card">
-        <h3>JavaScript</h3>
-        <p>Chai Aur Code, Hitesh Choudhary</p>
-    </div>
-
-    <div class="card">
-        <h3>HTML</h3>
-        <p>CodeWithHarry, Apna College</p>
-    </div>
-
-    <div class="card">
-        <h3>CSS</h3>
-        <p>CodeWithHarry, Chai Aur Code</p>
-    </div>
-
-    <div class="card">
-        <h3>PHP</h3>
-        <p>CodeWithHarry</p>
-    </div>
-
-    <div class="card">
-        <h3>Go Language</h3>
-        <p>Hitesh Choudhary</p>
-    </div>
-
-    
-</div>
 
 </body>
+
 </html>
